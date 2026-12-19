@@ -1,0 +1,150 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #09090b;
+  --bg-sidebar: #0e0e12;
+  --bg-surface: #141419;
+  --bg-elevated: #1b1b22;
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.14);
+  --text-primary: #f4f4f5;
+  --text-secondary: #a1a1aa;
+  --text-muted: #71717a;
+  --accent: #a78bfa;
+  --accent-strong: #8b5cf6;
+  --accent-soft: rgba(139, 92, 246, 0.14);
+  --success: #34d399;
+  --warning: #fbbf24;
+  --danger: #f87171;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background: var(--bg-canvas);
+  color: var(--text-primary);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Subtle studio scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+/* Smooth shimmer animation for running tasks */
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.animate-shimmer {
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.03) 0%,
+    rgba(167, 139, 250, 0.12) 50%,
+    rgba(255, 255, 255, 0.03) 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 2.2s linear infinite;
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeSlideUp 0.24s ease-out both;
+}
+
+/* Prose styling inside assistant markdown bubbles */
+.studio-prose p {
+  margin: 0.4em 0;
+  line-height: 1.65;
+}
+
+.studio-prose p:first-child {
+  margin-top: 0;
+}
+
+.studio-prose p:last-child {
+  margin-bottom: 0;
+}
+
+.studio-prose ul,
+.studio-prose ol {
+  margin: 0.4em 0;
+  padding-left: 1.35em;
+}
+
+.studio-prose ul {
+  list-style-type: disc;
+}
+
+.studio-prose ol {
+  list-style-type: decimal;
+}
+
+.studio-prose li {
+  margin: 0.2em 0;
+  line-height: 1.6;
+}
+
+.studio-prose strong {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.studio-prose code {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 5px;
+  padding: 0.1em 0.38em;
+  font-size: 0.88em;
+  color: #e4e4e7;
+}
+
+.studio-prose a {
+  color: #c4b5fd;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.studio-prose blockquote {
+  border-left: 2px solid rgba(167, 139, 250, 0.5);
+  padding-left: 0.85em;
+  margin: 0.5em 0;
+  color: #d4d4d8;
+}

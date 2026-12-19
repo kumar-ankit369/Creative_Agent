@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# Environment variables (never commit real API keys!)
+.env
+.env.local
+.env.*.local
+
+# Debug & misc
+*.log
+.DS_Store
+Thumbs.db
