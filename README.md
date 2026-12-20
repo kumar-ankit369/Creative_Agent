@@ -6,8 +6,6 @@ An AI creative agent chat app built with **Next.js (App Router)**, **TypeScript*
 > - **Live app:** https://creativeagent-rust.vercel.app/
 > - **One-page write-up:** [WRITEUP.md](./WRITEUP.md) (also attached as PDF in the submission email)
 
-![App screenshot](./docs/screenshot-home.png)
-
 ---
 
 ## Try it in 30 seconds
